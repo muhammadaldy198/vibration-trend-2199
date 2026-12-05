@@ -1,4 +1,4 @@
-import os, json
+import os, json;
 number, rows = json.load(open('/input/'+ os.listdir('/input/')[0])).values();
 number, rows = zip(*((row) for row in zip(number, rows)if sorted(rows)[len(rows)>>1]<2*row [1]));
 p= len(rows)>>2;
